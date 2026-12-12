@@ -11,7 +11,8 @@
 // The JSON is copied in at build time by scripts/fetch-matrix.mjs.
 import React from 'react';
 import {
-  SiRust, SiPython, SiTypescript, SiHtml5, SiWebgpu, SiZsh, SiGnubash, SiNixos,
+  SiRust, SiPython, SiTypescript, SiHtml5, SiWebgpu, SiZsh, SiGnubash, SiNixos, SiC,
+  SiCplusplus,
 } from 'react-icons/si';
 // TbMathFunction stands in for Lean: react-icons ships no Lean logo (its only
 // "Lean" entry is Leanpub, an unrelated product). TbFileText stands in for
@@ -62,6 +63,8 @@ const ICONS: Record<string, { icon: React.ComponentType<{ className?: string; st
   lean: { icon: TbMathFunction, color: '#8B7CF6' },
   text: { icon: TbFileText, color: '#9AA4B2' },
   sql: { icon: TbDatabase, color: '#2FA4A9' },
+  c: { icon: SiC, color: '#A8B9CC' },
+  cpp: { icon: SiCplusplus, color: '#00599C' },
 };
 
 const STATUS_GLYPH: Record<Status, string> = {
